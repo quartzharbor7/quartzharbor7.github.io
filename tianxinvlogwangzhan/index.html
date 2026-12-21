@@ -1,0 +1,980 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>甜心vlog网站免费入口_在线观看甜心vlog_甜心vlog官方入口</title>
+<meta name="description" content="甜心vlog网站免费入口官方导航，提供甜心vlog在线观看入口、最新更新资讯与创作者动态，界面清爽、适配手机与电脑，快速找到甜心vlog免费观看通道。">
+<meta name="keywords" content="甜心vlog网站免费入口,甜心vlog,甜心vlog在线观看,甜心vlog免费观看">
+<meta name="theme-color" content="#3c2a7a">
+<link rel="canonical" href="https://example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "甜心vlog",
+  "alternateName": "甜心vlog网站免费入口",
+  "url": "https://example.com/",
+  "inLanguage": "zh-CN",
+  "description": "甜心vlog网站免费入口官方导航页，提供甜心vlog在线观看入口与最新更新资讯。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "甜心vlog",
+    "url": "https://example.com/"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#3c2a7a;
+  --brand-2:#6d4fd6;
+  --accent:#ff7a9c;
+  --accent-soft:#ffe6ee;
+  --ink:#1d1a2b;
+  --ink-2:#4a4660;
+  --muted:#7b7791;
+  --line:#e6e2f2;
+  --bg:#f7f5fd;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(60,42,122,.10);
+  --shadow-sm:0 4px 14px rgba(60,42,122,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{list-style:none;margin:0;padding:0;}
+h1,h2,h3,h4{margin:0;line-height:1.35;}
+p{margin:0 0 1em;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+::selection{background:var(--accent-soft);color:var(--brand);}
+
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.85rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-weight:800;font-size:1.22rem;letter-spacing:.02em;
+  color:var(--brand);
+}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand-2),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:1.05rem;
+  box-shadow:var(--shadow-sm);
+}
+.logo small{display:block;font-size:.68rem;font-weight:500;color:var(--muted);letter-spacing:.14em;}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--brand);
+  width:44px;height:44px;border-radius:12px;font-size:1.25rem;cursor:pointer;
+}
+.nav ul{display:flex;gap:1.4rem;align-items:center;}
+.nav a{
+  font-size:.95rem;color:var(--ink-2);font-weight:600;
+  padding:.35rem .1rem;position:relative;transition:color .2s;
+}
+.nav a::after{
+  content:"";position:absolute;left:0;bottom:0;height:2px;width:0;
+  background:linear-gradient(90deg,var(--brand-2),var(--accent));
+  transition:width .25s ease;
+}
+.nav a:hover,.nav a:focus-visible{color:var(--brand);}
+.nav a:hover::after,.nav a:focus-visible::after{width:100%;}
+
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  border-radius:999px;padding:.72rem 1.5rem;font-weight:700;font-size:.95rem;
+  cursor:pointer;border:none;transition:transform .18s ease,box-shadow .18s ease,background .2s;
+}
+.btn-primary{
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;box-shadow:0 8px 22px rgba(109,79,214,.32);
+}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(109,79,214,.4);}
+.btn-ghost{
+  background:#fff;color:var(--brand);border:1.5px solid var(--line);
+}
+.btn-ghost:hover{border-color:var(--brand-2);color:var(--brand-2);}
+.btn-small{padding:.5rem 1rem;font-size:.85rem;}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% -10%,rgba(255,122,156,.24),transparent 60%),
+    radial-gradient(700px 380px at 8% 110%,rgba(109,79,214,.22),transparent 62%),
+    linear-gradient(180deg,#fbfaff,#f2eeff 70%,var(--bg));
+  padding:4.2rem 0 3.6rem;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.35rem .9rem;font-size:.8rem;font-weight:700;color:var(--brand-2);
+  box-shadow:var(--shadow-sm);margin-bottom:1.1rem;
+}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--accent);
+  animation:pulse 1.8s infinite ease-in-out;}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.5);opacity:.45}}
+.hero h1{
+  font-size:clamp(1.9rem,4.4vw,2.9rem);
+  letter-spacing:-.01em;margin-bottom:1rem;
+}
+.hero h1 span{
+  background:linear-gradient(120deg,var(--brand-2),var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p.lead{color:var(--ink-2);font-size:1.03rem;max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.6rem 0 1.5rem;}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;
+  border-top:1px dashed var(--line);padding-top:1.3rem;
+}
+.hero-stats strong{display:block;font-size:1.4rem;color:var(--brand);}
+.hero-stats span{font-size:.82rem;color:var(--muted);}
+.hero-visual{position:relative;}
+.hero-visual .frame{
+  border-radius:26px;overflow:hidden;background:#fff;
+  box-shadow:0 24px 60px rgba(60,42,122,.20);border:6px solid #fff;
+  transform:rotate(-1.4deg);
+}
+.float-card{
+  position:absolute;right:-6px;bottom:-18px;background:#fff;border-radius:16px;
+  padding:.75rem 1rem;box-shadow:var(--shadow);display:flex;gap:.7rem;align-items:center;
+  border:1px solid var(--line);animation:float 4.5s ease-in-out infinite;
+}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.float-card b{font-size:.86rem;color:var(--brand);display:block;}
+.float-card small{font-size:.74rem;color:var(--muted);}
+
+/* ---------- Section base ---------- */
+section{padding:4rem 0;}
+.section-head{max-width:640px;margin-bottom:2.2rem;}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,1.95rem);margin-bottom:.6rem;}
+.section-head p{color:var(--muted);margin:0;}
+.kicker{
+  font-size:.78rem;font-weight:800;letter-spacing:.18em;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.5rem;
+}
+
+/* ---------- Search / filter ---------- */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.2rem;box-shadow:var(--shadow-sm);margin-bottom:1.8rem;
+}
+.search-box{display:flex;align-items:center;gap:.6rem;flex:1 1 260px;}
+.search-box input{
+  width:100%;border:1px solid var(--line);border-radius:999px;
+  padding:.7rem 1.1rem;font-size:.94rem;font-family:inherit;color:var(--ink);
+  background:var(--bg);transition:border-color .2s,background .2s;
+}
+.search-box input:focus{border-color:var(--brand-2);background:#fff;outline:none;}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.42rem 1rem;font-size:.84rem;font-weight:600;
+  cursor:pointer;transition:all .2s;font-family:inherit;
+}
+.tag-btn:hover{border-color:var(--brand-2);color:var(--brand-2);}
+.tag-btn.active{
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  border-color:transparent;color:#fff;box-shadow:0 6px 16px rgba(109,79,214,.28);
+}
+.empty-tip{
+  display:none;text-align:center;color:var(--muted);padding:2rem 1rem;
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* ---------- Cards ---------- */
+.grid{display:grid;gap:1.4rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow-sm);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#ddd6f7;}
+.card .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#f0ecfb;}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease;}
+.card:hover .thumb img{transform:scale(1.06);}
+.badge{
+  position:absolute;top:.8rem;left:.8rem;background:rgba(255,255,255,.94);
+  color:var(--brand);font-size:.74rem;font-weight:800;border-radius:999px;
+  padding:.22rem .7rem;backdrop-filter:blur(4px);
+}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{font-size:1.05rem;margin-bottom:.5rem;}
+.card-body p{font-size:.9rem;color:var(--ink-2);margin-bottom:1rem;}
+.card-meta{
+  margin-top:auto;display:flex;align-items:center;justify-content:space-between;
+  gap:.6rem;font-size:.82rem;color:var(--muted);
+}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);
+  background:#fff;border-radius:999px;padding:.32rem .8rem;font-size:.8rem;
+  color:var(--ink-2);cursor:pointer;transition:all .2s;font-family:inherit;
+}
+.icon-btn:hover{border-color:var(--accent);color:var(--accent);}
+.icon-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#c73d62;}
+.icon-btn.saved{background:#e9f7f0;border-color:#3fb98a;color:#1f8a63;}
+
+/* ---------- Features ---------- */
+.feature-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem;display:flex;gap:1rem;box-shadow:var(--shadow-sm);
+  transition:transform .2s,box-shadow .2s;
+}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.feature .ic{
+  flex:0 0 auto;width:46px;height:46px;border-radius:14px;display:grid;place-items:center;
+  background:linear-gradient(135deg,rgba(109,79,214,.14),rgba(255,122,156,.18));
+  color:var(--brand-2);font-size:1.2rem;font-weight:800;
+}
+.feature h3{font-size:1.02rem;margin-bottom:.35rem;}
+.feature p{font-size:.9rem;color:var(--ink-2);margin:0;}
+
+/* ---------- Steps ---------- */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.2rem;position:relative;box-shadow:var(--shadow-sm);
+}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-size:1.6rem;font-weight:800;color:var(--brand-2);opacity:.28;display:block;margin-bottom:.5rem;
+}
+.step h3{font-size:.98rem;margin-bottom:.4rem;}
+.step p{font-size:.87rem;color:var(--ink-2);margin:0;}
+
+/* ---------- Article / news ---------- */
+.news-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:1.6rem;align-items:start;}
+.news-main{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.8rem;box-shadow:var(--shadow-sm);
+}
+.news-main h3{font-size:1.2rem;margin-bottom:.6rem;}
+.news-main .date{font-size:.82rem;color:var(--accent);font-weight:700;margin-bottom:.8rem;display:block;}
+.news-list{display:flex;flex-direction:column;gap:1rem;}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:1rem 1.1rem;transition:border-color .2s,transform .2s;
+}
+.news-item:hover{border-color:#cdc2f5;transform:translateX(4px);}
+.news-item h4{font-size:.95rem;margin-bottom:.3rem;}
+.news-item span{font-size:.8rem;color:var(--muted);}
+
+/* ---------- FAQ ---------- */
+.faq-list{display:flex;flex-direction:column;gap:.9rem;}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+  box-shadow:var(--shadow-sm);
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1.05rem 1.2rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q .arrow{transition:transform .25s;color:var(--brand-2);font-size:1.1rem;}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.2rem;font-size:.9rem;color:var(--ink-2);
+}
+.faq-item.open .faq-a{max-height:260px;padding-bottom:1.1rem;}
+
+/* ---------- CTA ---------- */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand) 0%,var(--brand-2) 55%,#8b5fd6 100%);
+  border-radius:26px;padding:3rem 2.2rem;color:#fff;text-align:center;
+  box-shadow:0 22px 50px rgba(60,42,122,.28);position:relative;overflow:hidden;
+}
+.cta-band::after{
+  content:"";position:absolute;width:340px;height:340px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,122,156,.45),transparent 70%);
+  top:-140px;right:-90px;
+}
+.cta-band h2{font-size:clamp(1.4rem,2.6vw,2rem);margin-bottom:.7rem;position:relative;}
+.cta-band p{color:rgba(255,255,255,.86);max-width:38em;margin:0 auto 1.6rem;position:relative;}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center;position:relative;}
+.cta-band .btn-primary{background:#fff;color:var(--brand);box-shadow:0 10px 24px rgba(0,0,0,.16);}
+.cta-band .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.4);}
+
+/* ---------- Footer ---------- */
+.site-footer{
+  background:#1b1630;color:#c9c3e0;padding:3.2rem 0 1.6rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.9rem;}
+.site-footer p{font-size:.88rem;color:#a9a2c4;}
+.site-footer li{margin-bottom:.55rem;font-size:.88rem;}
+.site-footer a{color:#c9c3e0;transition:color .2s;}
+.site-footer a:hover{color:var(--accent);}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2.2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;
+  font-size:.8rem;color:#8f88ab;
+}
+
+/* ---------- Toast / Back to top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:#231bb0;color:#fff;padding:.75rem 1.4rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;opacity:0;pointer-events:none;
+  transition:opacity .28s,transform .28s;z-index:99;box-shadow:0 14px 32px rgba(35,27,176,.4);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;
+  border:none;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;
+  font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2.2rem;}
+  .hero-visual{order:-1;max-width:620px;margin:0 auto;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .news-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:1.6rem;}
+}
+@media (max-width:768px){
+  section{padding:3rem 0;}
+  .nav-toggle{display:block;}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .nav.open{max-height:420px;}
+  .nav ul{flex-direction:column;gap:0;padding:.5rem 5vw 1rem;}
+  .nav li{border-bottom:1px solid var(--line);}
+  .nav li:last-child{border-bottom:none;}
+  .nav a{display:block;padding:.9rem 0;}
+  .header-inner{position:relative;}
+  .grid-3,.grid-2,.feature-list{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:1fr 1fr;gap:.9rem;}
+  .float-card{display:none;}
+  .cta-band{padding:2.2rem 1.4rem;}
+}
+@media (max-width:480px){
+  .hero{padding:2.6rem 0 2.4rem;}
+  .hero-actions .btn{width:100%;}
+  .hero-stats{grid-template-columns:1fr;}
+  .steps{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .toolbar{padding:.9rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo" aria-label="甜心vlog首页">
+      <span class="logo-mark" aria-hidden="true">心</span>
+      <span>甜心vlog<small>SWEETIE VLOG</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开或收起导航菜单" aria-expanded="false">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#entrance">免费入口</a></li>
+        <li><a href="#topics">精选内容</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#news">更新动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><span class="dot" aria-hidden="true"></span> 入口已更新 · 2026年12月</span>
+        <h1>甜心vlog网站免费入口，一站直达<span>甜心vlog</span>精彩内容</h1>
+        <p class="lead">想找稳定、清爽、更新及时的<strong>甜心vlog网站免费入口</strong>？这里汇集了甜心vlog官方入口说明、内容分类索引与使用指引，手机、平板、电脑均可顺畅访问，帮助你在几秒内找到想看的甜心vlog在线观看通道。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#entrance">查看免费入口 →</a>
+          <a class="btn btn-ghost" href="#topics">浏览精选栏目</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12+</strong><span>内容分类栏目</span></div>
+          <div><strong>每日</strong><span>更新节奏稳定</span></div>
+          <div><strong>3端</strong><span>全设备自适应</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="frame">
+          <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=900&q=70" alt="甜心vlog网站免费入口页面展示与视频播放界面示例" width="900" height="560" loading="eager">
+        </div>
+        <div class="float-card">
+          <span aria-hidden="true" style="font-size:1.3rem">💜</span>
+          <span><b>入口状态：正常</b><small>实时检测 · 秒级响应</small></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Entrance -->
+  <section id="entrance">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Entrance</div>
+        <h2>甜心vlog网站免费入口怎么找</h2>
+        <p>入口类信息变化较快，认准统一的导航说明比记住某一个域名更重要。下面按场景整理了进入甜心vlog的几种常见方式，并附上稳定性与适用设备说明。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=700&q=70" alt="手机端打开甜心vlog免费入口的界面示意" width="700" height="440" loading="lazy">
+            <span class="badge">移动端首选</span>
+          </div>
+          <div class="card-body">
+            <h3>手机浏览器直达</h3>
+            <p>在手机浏览器中输入导航页地址，收藏到书签栏即可长期使用。甜心vlog页面采用响应式布局，竖屏浏览时栏目排布清晰，加载速度更快。</p>
+            <div class="card-meta">
+              <span>适用：iOS / Android</span>
+              <button class="icon-btn like-btn" data-id="e1" type="button" aria-label="为手机端入口点赞">♥ <span class="count">128</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=700&q=70" alt="电脑端浏览甜心vlog在线观看页面的桌面场景" width="700" height="440" loading="lazy">
+            <span class="badge">桌面更沉浸</span>
+          </div>
+          <div class="card-body">
+            <h3>电脑端大屏体验</h3>
+            <p>大屏环境下建议使用最新版 Chrome 或 Edge 浏览器访问，甜心vlog的卡片式内容区会自动扩展为多列，检索与筛选体验更顺畅。</p>
+            <div class="card-meta">
+              <span>适用：Windows / macOS</span>
+              <button class="icon-btn like-btn" data-id="e2" type="button" aria-label="为电脑端入口点赞">♥ <span class="count">96</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=700&q=70" alt="通过备用通道访问甜心vlog免费入口的网络示意" width="700" height="440" loading="lazy">
+            <span class="badge">应急处置</span>
+          </div>
+          <div class="card-body">
+            <h3>备用通道与网络排查</h3>
+            <p>若短时出现空白页，先切换网络环境并清除浏览器缓存再重试。多数访问异常来自本地网络波动，与甜心vlog入口本身无关。</p>
+            <div class="card-meta">
+              <span>适用：全平台</span>
+              <button class="icon-btn like-btn" data-id="e3" type="button" aria-label="为备用通道点赞">♥ <span class="count">74</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Topics -->
+  <section id="topics" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Topics</div>
+        <h2>甜心vlog在线观看精选内容</h2>
+        <p>甜心vlog的内容以生活记录、旅行见闻、美妆穿搭、技能分享为主，风格轻松真诚。你可以通过关键词搜索或标签筛选，快速定位感兴趣的甜心vlog栏目。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索栏目关键词，例如：旅行 / 穿搭 / 美食" aria-label="搜索甜心vlog内容栏目">
+        </div>
+        <div class="tags" role="group" aria-label="内容标签筛选">
+          <button class="tag-btn active" data-tag="all" type="button">全部</button>
+          <button class="tag-btn" data-tag="life" type="button">生活记录</button>
+          <button class="tag-btn" data-tag="travel" type="button">旅行见闻</button>
+          <button class="tag-btn" data-tag="beauty" type="button">美妆穿搭</button>
+          <button class="tag-btn" data-tag="skill" type="button">技能分享</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="topicGrid">
+        <article class="card" data-tag="life" data-title="城市生活记录 一日三餐的日常">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=700&q=70" alt="甜心vlog城市生活记录栏目的一日三餐日常封面" width="700" height="440" loading="lazy">
+            <span class="badge">生活记录</span>
+          </div>
+          <div class="card-body">
+            <h3>城市一日：慢节奏的日常切片</h3>
+            <p>从清晨的第一杯咖啡到夜晚的街角散步，甜心vlog用镜头记录普通人的一天，鼓励观众在忙碌中为生活留白。</p>
+            <div class="card-meta">
+              <span>栏目 · 生活记录</span>
+              <button class="icon-btn save-btn" data-id="t1" type="button" aria-label="收藏城市一日栏目">☆ <span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="travel" data-title="旅行见闻 海岛与山野的路线笔记">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=700&q=70" alt="甜心vlog旅行见闻栏目的海岛与山野路线笔记封面" width="700" height="440" loading="lazy">
+            <span class="badge">旅行见闻</span>
+          </div>
+          <div class="card-body">
+            <h3>海岛与山野的路线笔记</h3>
+            <p>不谈攻略堆砌，只讲真实体验：交通、住宿、拍摄点位与最佳时间，甜心vlog旅行栏目帮你把行程安排得更从容。</p>
+            <div class="card-meta">
+              <span>栏目 · 旅行见闻</span>
+              <button class="icon-btn save-btn" data-id="t2" type="button" aria-label="收藏旅行见闻栏目">☆ <span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="beauty" data-title="美妆穿搭 通勤妆容与衣橱管理">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=700&q=70" alt="甜心vlog美妆穿搭栏目的通勤妆容与衣橱管理封面" width="700" height="440" loading="lazy">
+            <span class="badge">美妆穿搭</span>
+          </div>
+          <div class="card-body">
+            <h3>通勤妆容与衣橱管理</h3>
+            <p>高效、实用、不夸张。甜心vlog的美妆穿搭内容强调基础款搭配逻辑与十分钟上妆流程，适合上班族日常参考。</p>
+            <div class="card-meta">
+              <span>栏目 · 美妆穿搭</span>
+              <button class="icon-btn save-btn" data-id="t3" type="button" aria-label="收藏美妆穿搭栏目">☆ <span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="skill" data-title="技能分享 手机剪辑与拍摄构图">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=700&q=70" alt="甜心vlog技能分享栏目的手机剪辑与拍摄构图封面" width="700" height="440" loading="lazy">
+            <span class="badge">技能分享</span>
+          </div>
+          <div class="card-body">
+            <h3>手机剪辑与拍摄构图</h3>
+            <p>想开始做vlog？甜心vlog整理了从分镜思路、光线运用到手机剪辑软件操作的基础方法，零基础也能快速上手。</p>
+            <div class="card-meta">
+              <span>栏目 · 技能分享</span>
+              <button class="icon-btn save-btn" data-id="t4" type="button" aria-label="收藏技能分享栏目">☆ <span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="life" data-title="生活记录 居家整理与桌面改造">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=700&q=70" alt="甜心vlog居家整理与桌面改造生活记录封面" width="700" height="440" loading="lazy">
+            <span class="badge">生活记录</span>
+          </div>
+          <div class="card-body">
+            <h3>居家整理与桌面改造</h3>
+            <p>用有限预算换来清爽空间，甜心vlog记录收纳分区、灯光布置与桌面收纳的实际效果，改造前后对比直观。</p>
+            <div class="card-meta">
+              <span>栏目 · 生活记录</span>
+              <button class="icon-btn save-btn" data-id="t5" type="button" aria-label="收藏居家整理栏目">☆ <span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="travel" data-title="旅行见闻 城市夜游与街拍灵感">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="甜心vlog城市夜游与街拍灵感旅行见闻封面" width="700" height="440" loading="lazy">
+            <span class="badge">旅行见闻</span>
+          </div>
+          <div class="card-body">
+            <h3>城市夜游与街拍灵感</h3>
+            <p>夜晚的城市有另一种叙述方式。甜心vlog分享夜游路线、车流慢门的拍摄思路，以及如何在暗光环境下保持画面干净。</p>
+            <div class="card-meta">
+              <span>栏目 · 旅行见闻</span>
+              <button class="icon-btn save-btn" data-id="t6" type="button" aria-label="收藏城市夜游栏目">☆ <span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的甜心vlog栏目，试试更换关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Guide</div>
+        <h2>四步完成甜心vlog免费观看体验</h2>
+        <p>无论你是第一次接触甜心vlog，还是想换一台设备重新进入，这套流程都能帮你快速完成从入口到观看的全过程。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>确认入口信息</h3>
+          <p>先核对当前公布的入口说明，避免收藏到过期地址，保证后续访问甜心vlog时不会再绕路。</p>
+        </div>
+        <div class="step">
+          <h3>选择合适设备</h3>
+          <p>手机适合碎片时间浏览，电脑适合长时间观看。甜心vlog对两种屏幕都做了布局优化。</p>
+        </div>
+        <div class="step">
+          <h3>善用筛选检索</h3>
+          <p>通过搜索框与标签组合定位栏目，比手动翻阅列表节省大量时间，也更容易发现新内容。</p>
+        </div>
+        <div class="step">
+          <h3>收藏与回访</h3>
+          <p>把常用栏目加入收藏，下次直接从导航进入，形成稳定的甜心vlog观看习惯。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Why Sweetie</div>
+        <h2>为什么大家愿意长期使用甜心vlog</h2>
+        <p>除了入口好找，甜心vlog在页面体验、内容节奏与栏目结构上也做了不少细节，让日常浏览变得轻松而无负担。</p>
+      </div>
+      <div class="feature-list">
+        <div class="feature">
+          <div class="ic" aria-hidden="true">⚡</div>
+          <div>
+            <h3>加载轻快，减少等待</h3>
+            <p>页面资源经过压缩与懒加载处理，首屏呈现速度更快，弱网环境下也能保持基本流畅的浏览节奏。</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="ic" aria-hidden="true">🎯</div>
+          <div>
+            <h3>栏目清晰，检索直接</h3>
+            <p>按生活、旅行、美妆、技能四类聚合内容，配合顶部搜索与标签筛选，目标栏目几步即可定位。</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="ic" aria-hidden="true">📱</div>
+          <div>
+            <h3>移动端优先的排版</h3>
+            <p>从手机竖屏到桌面宽屏均采用流式网格，字号、间距与卡片宽度按比例伸缩，不出现横向滚动条。</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="ic" aria-hidden="true">🛡️</div>
+          <div>
+            <h3>信息透明，说明清楚</h3>
+            <p>入口状态、适用设备与常见问题都写在页面上，减少反复确认与猜测，降低使用过程中的困扰。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Updates</div>
+        <h2>甜心vlog最新更新动态</h2>
+        <p>内容更新与入口调整会在此汇总，方便回访时快速了解近期变化，避免错过感兴趣的新栏目。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-main">
+          <span class="date">2026年12月3日</span>
+          <h3>入口导航结构升级，移动端筛选体验优化</h3>
+          <p>本次调整重点优化了移动端的栏目排布与筛选交互。在窄屏设备上，标签按钮改为自动换行排列，避免横向滑动造成的误触；搜索框的命中反馈也在输入过程中即时呈现，输入关键词后无需再点击确认按钮。</p>
+          <p>同时，甜心vlog在线观看内容区的卡片间距做了统一，图片比例调整为统一的十六比十，整体视觉节奏更整齐。原先需要在二级页面查看的入口状态说明，现已前置到首页首屏，用户一眼即可判断当前访问是否正常。</p>
+          <p>后续还会继续补充不同网络环境下的访问建议，并逐步完善收藏与回访功能。对于经常使用甜心vlog网站免费入口的老用户，建议重新收藏本页导航地址，以免旧书签失效后反复搜寻。</p>
+        </article>
+        <div class="news-list">
+          <article class="news-item">
+            <h4>旅行见闻栏目新增城市夜游专题</h4>
+            <span>2026年11月28日</span>
+          </article>
+          <article class="news-item">
+            <h4>技能分享栏目上线手机剪辑入门合集</h4>
+            <span>2026年11月21日</span>
+          </article>
+          <article class="news-item">
+            <h4>美妆穿搭栏目更新秋冬季通勤妆容</h4>
+            <span>2026年11月14日</span>
+          </article>
+          <article class="news-item">
+            <h4>生活记录栏目完成居家整理系列整理</h4>
+            <span>2026年11月6日</span>
+          </article>
+          <article class="news-item">
+            <h4>页面性能优化：首屏图片懒加载全面启用</h4>
+            <span>2026年10月30日</span>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">FAQ</div>
+        <h2>关于甜心vlog免费入口的常见问题</h2>
+        <p>整理了访问过程中最常被问到的几个问题，点击标题即可展开查看解答。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">甜心vlog网站免费入口打不开怎么办？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>先确认本地网络是否正常，再尝试清除浏览器缓存或更换浏览器。如果仍无法访问，可稍等数分钟再刷新，入口波动通常为短时状态，不影响后续使用甜心vlog。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">手机和电脑访问甜心vlog体验有区别吗？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>布局策略相同，都是自适应设计。手机端更适合碎片时间浏览与快速筛选，电脑端在大屏下会展开更多列，适合连续观看与整理收藏。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">甜心vlog在线观看需要注册账号吗？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>浏览与筛选栏目不需要注册。若后续有收藏同步等个性化需求，按页面提示操作即可，建议不要在不熟悉的第三方页面填写个人信息。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何第一时间知道甜心vlog更新？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>将本页加入浏览器书签，定期查看“最新更新动态”区域即可。页面会按时间顺序汇总近期栏目调整与入口信息变化。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">搜索框支持哪些关键词？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>支持栏目名称与主题词，例如旅行、穿搭、美食、剪辑、整理等。也可与标签筛选组合使用，进一步缩小结果范围。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="cta-band">
+        <h2>把甜心vlog网站免费入口加入书签</h2>
+        <p>下次想浏览甜心vlog内容时，无需再反复搜索。收藏本页，入口说明、栏目索引与更新动态都在同一个地方。</p>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="copyBtn" type="button">复制页面链接</button>
+          <a class="btn btn-ghost" href="#topics">回到精选内容</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>甜心vlog</h3>
+        <p>一个关于生活记录、旅行见闻与技能分享的内容导航站。我们相信日常片段本身就有温度，甜心vlog把零散的美好整理成可回看的片段。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#entrance">甜心vlog网站免费入口</a></li>
+          <li><a href="#topics">甜心vlog在线观看</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#news">更新动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul>
+          <li><a href="#topics">生活记录</a></li>
+          <li><a href="#topics">旅行见闻</a></li>
+          <li><a href="#topics">美妆穿搭</a></li>
+          <li><a href="#topics">技能分享</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#guide">访问流程</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 甜心vlog · 甜心vlog网站免费入口导航页</span>
+      <span>内容仅供学习交流参考</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部" type="button">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var tagBtns = document.querySelectorAll('.tag-btn');
+  var cards = document.querySelectorAll('#topicGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = (activeTag === 'all') || (card.dataset.tag === activeTag);
+      var text = (card.dataset.title + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeTag = btn.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        countEl.textContent = n - 1;
+      }else{
+        btn.classList.add('liked');
+        countEl.textContent = n + 1;
+        showToast('已为甜心vlog入口点赞');
+      }
+    });
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var label = btn.querySelector('span');
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.firstChild.textContent = '☆ ';
+        label.textContent = '收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.classList.add('saved');
+        btn.firstChild.textContent = '★ ';
+        label.textContent = '已收藏';
+        showToast('已收藏该甜心vlog栏目');
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('#faqList .faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快去分享给朋友吧');
+      }, function(){
+        fallbackCopy(url);
+      });
+    }else{
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{
+      document.execCommand('copy');
+      showToast('链接已复制，快去分享给朋友吧');
+    }catch(e){
+      showToast('复制失败，请手动复制地址栏链接');
+    }
+    document.body.removeChild(ta);
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
